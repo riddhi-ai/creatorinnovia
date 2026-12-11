@@ -1,0 +1,10 @@
+{
+  "name": "creatorinnovia-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Creator Innovia — Editorial Creative Workspace & Role-Scoped Portal",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5173",
+    "preview": "python -m http.server 5173"
+  }
+}
