@@ -1,4 +1,4 @@
-# Creator Innovia — Editorial Creative Workspace
+# Creator Innovia : Editorial Creative Workspace
 
 An editorial, warm-paper creative workspace for content creators, production team members, and brand collaborators. Built with zero external runtime frameworks so it opens cleanly in VS Code and deploys anywhere as static assets.
 
@@ -53,23 +53,4 @@ Click any card under **Quick Fill Verified Workspace Profiles** on the left logi
 
 ---
 
-## Pushing to GitHub from VS Code
 
-1. Open the integrated terminal inside `creatorinnovia-workspace`:
-   ```bash
-   git init
-   git add .
-   git commit -m "feat: add editorial creator workspace with role-scoped auth"
-   ```
-2. Create an empty repository on GitHub (without initializing a README or license so there are no merge conflicts), copy its HTTPS URL, and push:
-   ```bash
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo-name>.git
-   git push -u origin main
-   ```
-3. For subsequent updates after editing files in VS Code:
-   ```bash
-   git add .
-   git commit -m "update: refine workspace views and interactions"
-   git push
-   ```
